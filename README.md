@@ -1113,6 +1113,7 @@
 - Truth should be tested before it is trusted.
 
 ### U
+- Ultimate power corrupts.
 - Uncertainty can open a door that force would only damage.
 - Uncertainty is worth less when it must be announced.
 - Uncertainty is easier to inherit than to understand.
@@ -21250,6 +21251,135 @@ For a text with cue counts capped at 9: `q = H + 2*S + 3*N`, and **Zero Circle**
 
 
 ## U
+
+# Ultimate Power Corrupts
+
+*A Mathorisms interpretation using regular mathematics, Zero Circle Mathematics, and the provisional HSN Quantitative Engine.*
+
+## 1. Regular Mathematics
+
+Let:
+
+- $P$ = concentration of power, from 0 to 10
+- $A$ = strength of accountability, from 0 to 1
+- $k$ = sensitivity of corruption risk to unchecked power
+- $C$ = illustrative corruption-risk index, from 0 to 10
+
+Model corruption risk as increasing with concentrated power and decreasing with accountability:
+
+$$
+\boxed{C=kP(1-A)}
+$$
+
+Assume:
+
+$$
+P=9,\qquad A=0.20,\qquad k=1
+$$
+
+Calculate:
+
+$$
+C=1(9)(1-0.20)=9(0.80)=\boxed{7.2}
+$$
+
+Now increase accountability to $A=0.60$, holding power constant:
+
+$$
+C'=1(9)(1-0.60)=9(0.40)=\boxed{3.6}
+$$
+
+The change is:
+
+$$
+\Delta C=3.6-7.2=\boxed{-3.6}
+$$
+
+Relative reduction:
+
+$$
+\frac{7.2-3.6}{7.2}\times100\%=\boxed{50\%}
+$$
+
+**Result:** Under these assumptions, stronger accountability reduces the modeled corruption-risk index from 7.2 to 3.6, a 50% reduction. These are hypothetical index values, not observed probabilities.
+
+## 2. Zero Circle Mathematics
+
+Use the provisional modulo-9 reduction:
+
+$$
+\boxed{ZC(n)=n\bmod9}
+$$
+
+To represent one decimal place as an integer, use $E(C)=10C$.
+
+Initial corruption-risk index:
+
+$$
+E(7.2)=72,\qquad ZC(72)=72\bmod9=\boxed{0}
+$$
+
+Index after increased accountability:
+
+$$
+E(3.6)=36,\qquad ZC(36)=36\bmod9=\boxed{0}
+$$
+
+Magnitude of change:
+
+$$
+E(|\Delta C|)=10(3.6)=36
+$$
+
+$$
+\boxed{ZC(36)=0}
+$$
+
+**Interpretation:** Both values reduce to the same residue because modulo-9 arithmetic loses magnitude information. A zero residue does **not** mean zero corruption risk or zero change.
+
+## 3. HSN Quantitative Engine
+
+Under the same provisional lexical HSN convention used for the other Mathorisms entries:
+
+- **H:** Harm-prevention keyword count
+- **S:** Support keyword count
+- **N:** Necessity/constraint keyword count
+
+The exact sentence **“Ultimate power corrupts.”** contains no matches in the current HSN keyword dictionaries:
+
+$$
+\boxed{(H,S,N)=(0,0,0)}
+$$
+
+With weights $1$, $2$, and $3$:
+
+$$
+q=H+2S+3N=0+2(0)+3(0)=0
+$$
+
+$$
+\boxed{ZC(q)=0\bmod9=0}
+$$
+
+This reflects the limits of the keyword-based HSN proxy, not an absence of ethical meaning.
+
+## 4. Combined Result
+
+| Measurement | Result |
+|---|---|
+| Initial corruption-risk index | $\boxed{C=7.2}$ |
+| Index with stronger accountability | $\boxed{C'=3.6}$ |
+| Change | $\boxed{\Delta C=-3.6}$ |
+| Relative reduction | $\boxed{50\%}$ |
+| Zero Circle of initial scaled index | $\boxed{ZC(72)=0}$ |
+| Zero Circle of revised scaled index | $\boxed{ZC(36)=0}$ |
+| HSN indicators | $\boxed{(H,S,N)=(0,0,0)}$ |
+| HSN Zero Circle | $\boxed{ZC(q)=0}$ |
+
+**Mathematical interpretation:** Concentrated power can increase opportunities for abuse when accountability is weak. In this illustrative model, stronger accountability reduces the risk index even when the amount of power remains unchanged.
+
+> **Model limitation:** “Ultimate power corrupts” is an aphorism, not a universal mathematical law. The equation and values are illustrative assumptions, not measured corruption probabilities. The Zero Circle modulo-9 rule and lexical HSN engine are provisional interpretations, not verified specifications of a separate mathematical system.
+
 
 ### U-01: Uncertainty is easiest to praise when someone else pays its price.
 
