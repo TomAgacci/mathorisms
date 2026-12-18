@@ -41,6 +41,7 @@
 - Art has a habit of returning in a different disguise.
 - Art is easier to inherit than to understand.
 - Art is not improved by making it louder.
+- Art is what you can get away with.
 - Art often arrives after the chance to use it.
 - Art teaches a lesson that comfort rarely volunteers.
 - Attention is easiest to praise when someone else pays its price.
@@ -1490,6 +1491,142 @@ $$
 
 The HSN result of zero reflects the current keyword-based engine, **not** an absence of emotional meaning.
 
+--------------------------------------------------------------------------------------------
+# Art Is What You Can Get Away With
+
+*A mathematical interpretation using regular mathematics, Zero Circle reduction, and the provisional HSN quantitative engine.*
+
+## 1. Regular Mathematics
+
+Interpret “get away with” as the degree to which an artistic experiment is accepted or tolerated by an audience or institution. This is a model of social reception, **not** a justification for causing harm or evading accountability.
+
+Let:
+
+- $C$ = creative novelty, on a scale from 0 to 10
+- $A$ = audience acceptance, from 0 to 1
+- $R$ = reputational or social resistance, from 0 to 1
+- $V$ = effective visibility or reception of the work
+
+A simple illustrative model is:
+
+$$
+\boxed{V=C\,A(1-R)}
+$$
+
+Assume:
+
+$$
+C=8,\qquad A=0.75,\qquad R=0.20
+$$
+
+Calculate:
+
+$$
+V=8(0.75)(1-0.20)=8(0.75)(0.80)=\boxed{4.8}
+$$
+
+For comparison, if resistance falls to $R=0.10$ while other inputs stay fixed:
+
+$$
+V'=8(0.75)(0.90)=5.4
+$$
+
+$$
+\boxed{\Delta V=5.4-4.8=0.6}
+$$
+
+The relative increase is:
+
+$$
+\frac{0.6}{4.8}\times100\%=\boxed{12.5\%}
+$$
+
+**Result:** In this illustrative model, reduced resistance increases effective reception from 4.8 to 5.4, a 12.5% increase. The numbers are assumed, not measured.
+
+## 2. Zero Circle Mathematics
+
+Using the provisional modulo-9 convention:
+
+$$
+\boxed{ZC(x)=x\bmod9}
+$$
+
+The reception scores contain decimals. To retain tenths as integers before reduction, define the encoding:
+
+$$
+E(V)=10V
+$$
+
+Initial reception:
+
+$$
+E(4.8)=48,\qquad ZC(48)=48\bmod9=\boxed{3}
+$$
+
+Revised reception:
+
+$$
+E(5.4)=54,\qquad ZC(54)=54\bmod9=\boxed{0}
+$$
+
+Change:
+
+$$
+E(\Delta V)=10(0.6)=6
+$$
+
+$$
+\boxed{ZC(E(\Delta V))=6\bmod9=6}
+$$
+
+**Interpretation:** The residues 3, 0, and 6 are cyclic encodings of the scaled values, not direct measurements of artistic merit. Zero is a valid residue, not a claim that reception disappears.
+
+## 3. HSN Quantitative Engine
+
+Use the same provisional keyword-counting convention as the preceding Mathorisms entry:
+
+- **H:** Harm-prevention indicators
+- **S:** Support indicators
+- **N:** Necessity indicators
+
+For the exact sentence **“Art is what you can get away with”**, no words match the current HSN dictionaries:
+
+$$
+\boxed{(H,S,N)=(0,0,0)}
+$$
+
+With weights $1$, $2$, and $3$:
+
+$$
+q=H+2S+3N=0+2(0)+3(0)=0
+$$
+
+$$
+\boxed{ZC(q)=0\bmod9=0}
+$$
+
+This zero reflects a limitation of the lexical indicator system. It does not mean the sentence has no creative, social, or ethical significance.
+
+## 4. Combined Result
+
+| Measurement | Result |
+|---|---|
+| Initial reception | $\boxed{V=4.8}$ |
+| Reception after lower resistance | $\boxed{V'=5.4}$ |
+| Change | $\boxed{\Delta V=+0.6}$ |
+| Relative change | $\boxed{12.5\%}$ |
+| Zero Circle of initial scaled reception | $\boxed{ZC(48)=3}$ |
+| Zero Circle of revised scaled reception | $\boxed{ZC(54)=0}$ |
+| Zero Circle of scaled change | $\boxed{ZC(6)=6}$ |
+| HSN indicators | $\boxed{(H,S,N)=(0,0,0)}$ |
+| HSN Zero Circle | $\boxed{ZC(q)=0}$ |
+
+**Mathematical interpretation:** Under the chosen assumptions, a novel work can achieve greater effective reception when audience acceptance is high and resistance is low. The model distinguishes *being received as art* from *being morally permissible*.
+
+> **Model limitation:** Artistic value and acceptance are not objectively determined by these numbers. The formula is illustrative, not a theorem or empirical law. Zero Circle is provisionally implemented using modulo 9; HSN is a keyword-based proxy rather than a verified specification of a separate quantitative system.
+
+
+--------------------------------------------------------------------------------------------
 # Mathorisms: Regular Mathematics and Zero Circle Equivalents
 
 ## HSN Quantitative Engine, provisional mapping
