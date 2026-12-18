@@ -1,11 +1,8 @@
 # Mathorisms
 ## Alphabetical Collection of Aphorisms, Idioms, and Adages
 
-<!-- Combined original additions and reconstructed generated A-Z collection. -->
-<br>
 
 ### A
-<br>
 - A barking dog never bites (This does not mean bar fights, just gtfo in that case ie. any port in a storm)
 - A bird in the hand is worth two in the bush
 - A chain is only as strong as its weakest link
@@ -83,10 +80,8 @@
 - Authority loses its value when measured only in coins.
 - Authority may begin as a whisper and end as a rule.
 - Authority turns into a burden when carried only for applause.
-<br>
 
 ### B
-<br>
 - Beggars are choosers (iconoclasted aphorism) hcboinemaxtittyshobrvo
 - Being with everything you be with nothing, being with nothing you'll be with everything.
 - Better late than never; better safe than sorry
@@ -143,10 +138,8 @@
 - Business can open a door that force would only damage.
 - Business is worth less when it must be announced.
 - Business is easier to inherit than to understand.
-<br>
 
 ### C
-<br>
 - Carpe diem... Sieze the day
 - Civilization begins with order, grows with liberty, and dies in chaos.
 - Cleanliness is next to godliness
@@ -204,10 +197,8 @@
 - Custom finds a shortcut that patience would never take.
 - Custom may survive the argument but not the evidence.
 - Custom is not improved by making it louder.
-<br>
 
 ### D
-<br>
 - Discretion is the better part of valor
 - Do unto others as you would want done upon yourself
 - Don't bite off more than you can chew; take only what you need.
@@ -276,10 +267,8 @@
 - Duty is most revealing when no reward is offered.
 - Duty has a habit of returning in a different disguise.
 - Duty often arrives after the chance to use it.
-<br>
 
 ### E
-<br>
 - 8 hours of nightly sleep is 8 million in the bank
 - Effort teaches a lesson that comfort rarely volunteers.
 - Effort loses its value when measured only in coins.
@@ -331,10 +320,8 @@
 - Experience is worth less when it must be announced.
 - Experience is easier to inherit than to understand.
 - Experience teaches a lesson that comfort rarely volunteers.
-<br>
 
 ### F
-<br>
 - Free your mind, and the rest will follow.
 - Failure is easiest to praise when someone else pays its price.
 - Failure may begin as a whisper and end as a rule.
@@ -386,10 +373,8 @@
 - Futures may survive the argument but not the evidence.
 - Futures is not improved by making it louder.
 - Futures is easiest to praise when someone else pays its price.
-<br>
 
 ### G
-<br>
 - God may forgive you, but I won’t. I won’t even try.
 - Generosity is no substitute for knowing when to stop.
 - Generosity turns into a burden when carried only for applause.
@@ -441,10 +426,8 @@
 - Guidance has a habit of returning in a different disguise.
 - Guidance often arrives after the chance to use it.
 - Guidance is no substitute for knowing when to stop.
-<br>
 
 ### H
-<br>
 - Human Beings, poem by Satan - They love sports, they hate bad news, they drink beer, and they watch television.
 - Habit loses its value when measured only in coins.
 - Habit can conceal a question more important than the answer.
@@ -496,10 +479,8 @@
 - Humility is easier to inherit than to understand.
 - Humility teaches a lesson that comfort rarely volunteers.
 - Humility loses its value when measured only in coins.
-<br>
 
 ### I
-<br>
 - If you build a better mousetrap the world will clear a path to your door
 - If you feed the gulls, they'll pay you in shit
 - In order to maintain a convention, you must first break said convention
@@ -553,10 +534,8 @@
 - Integrity is not improved by making it louder.
 - Integrity is easiest to praise when someone else pays its price.
 - Integrity may begin as a whisper and end as a rule.
-<br>
 
 ### J
-<br>
 - Jargon turns into a burden when carried only for applause.
 - Jargon is a bridge only if someone crosses it.
 - Jargon can be borrowed, but its consequences cannot.
@@ -607,10 +586,8 @@
 - Justice often arrives after the chance to use it.
 - Justice is no substitute for knowing when to stop.
 - Justice turns into a burden when carried only for applause.
-<br>
 
 ### K
-<br>
 - Keep your friends close, and your enemies closer
 - Keepsakes can conceal a question more important than the answer.
 - Keepsakes is seldom noticed until its absence becomes expensive.
@@ -662,10 +639,8 @@
 - Knowledge teaches a lesson that comfort rarely volunteers.
 - Knowledge loses its value when measured only in coins.
 - Knowledge can conceal a question more important than the answer.
-<br>
 
 ### L
-<br>
 - Life is dependent on humility
 - Labor cannot repair what pride refuses to name.
 - Labor makes a poor compass when fear holds the needle.
@@ -717,10 +692,8 @@
 - Loyalty is easiest to praise when someone else pays its price.
 - Loyalty may begin as a whisper and end as a rule.
 - Loyalty cannot repair what pride refuses to name.
-<br>
 
 ### M
-<br>
 - Most problems are solved on the world's stage
 - Machines is a bridge only if someone crosses it.
 - Machines can be borrowed, but its consequences cannot.
@@ -772,10 +745,8 @@
 - Music is no substitute for knowing when to stop.
 - Music turns into a burden when carried only for applause.
 - Music is a bridge only if someone crosses it.
-<br>
 
 ### N
-<br>
 - No one is innocent
 - No publicity
 - Names is seldom noticed until its absence becomes expensive.
@@ -828,10 +799,8 @@
 - Numbers loses its value when measured only in coins.
 - Numbers can conceal a question more important than the answer.
 - Numbers is seldom noticed until its absence becomes expensive.
-<br>
 
 ### O
-<br>
 - Obedience makes a poor compass when fear holds the needle.
 - Obedience leaves footprints even when it claims to stand still.
 - Obedience can open a door that force would only damage.
@@ -882,10 +851,8 @@
 - Ownership may begin as a whisper and end as a rule.
 - Ownership cannot repair what pride refuses to name.
 - Ownership makes a poor compass when fear holds the needle.
-<br>
 
 ### P
-<br>
 - Patience can be borrowed, but its consequences cannot.
 - Patience looks different from the other side of a locked gate.
 - Patience finds a shortcut that patience would never take.
@@ -936,10 +903,8 @@
 - Promises turns into a burden when carried only for applause.
 - Promises is a bridge only if someone crosses it.
 - Promises can be borrowed, but its consequences cannot.
-<br>
 
 ### Q
-<br>
 - Quality grows more convincing when nobody asks for proof.
 - Quality should be tested before it is trusted.
 - Quality is most revealing when no reward is offered.
@@ -990,10 +955,8 @@
 - Quotes can conceal a question more important than the answer.
 - Quotes is seldom noticed until its absence becomes expensive.
 - Quotes grows more convincing when nobody asks for proof.
-<br>
 
 ### R
-<br>
 - Reason leaves footprints even when it claims to stand still.
 - Reason can open a door that force would only damage.
 - Reason is worth less when it must be announced.
@@ -1044,10 +1007,8 @@
 - Risk cannot repair what pride refuses to name.
 - Risk makes a poor compass when fear holds the needle.
 - Risk leaves footprints even when it claims to stand still.
-<br>
 
 ### S
-<br>
 - Safety looks different from the other side of a locked gate.
 - Safety finds a shortcut that patience would never take.
 - Safety may survive the argument but not the evidence.
@@ -1098,10 +1059,8 @@
 - Success is a bridge only if someone crosses it.
 - Success can be borrowed, but its consequences cannot.
 - Success looks different from the other side of a locked gate.
-<br>
 
 ### T
-<br>
 - Talent should be tested before it is trusted.
 - Talent is most revealing when no reward is offered.
 - Talent has a habit of returning in a different disguise.
@@ -1152,10 +1111,8 @@
 - Truth is seldom noticed until its absence becomes expensive.
 - Truth grows more convincing when nobody asks for proof.
 - Truth should be tested before it is trusted.
-<br>
 
 ### U
-<br>
 - Uncertainty can open a door that force would only damage.
 - Uncertainty is worth less when it must be announced.
 - Uncertainty is easier to inherit than to understand.
@@ -1206,10 +1163,8 @@
 - Utopia makes a poor compass when fear holds the needle.
 - Utopia leaves footprints even when it claims to stand still.
 - Utopia can open a door that force would only damage.
-<br>
 
 ### V
-<br>
 - Valor finds a shortcut that patience would never take.
 - Valor may survive the argument but not the evidence.
 - Valor is not improved by making it louder.
@@ -1260,10 +1215,8 @@
 - Voices can be borrowed, but its consequences cannot.
 - Voices looks different from the other side of a locked gate.
 - Voices finds a shortcut that patience would never take.
-<br>
 
 ### W
-<br>
 - Wages is most revealing when no reward is offered.
 - Wages has a habit of returning in a different disguise.
 - Wages often arrives after the chance to use it.
@@ -1314,10 +1267,8 @@
 - Worry grows more convincing when nobody asks for proof.
 - Worry should be tested before it is trusted.
 - Worry is most revealing when no reward is offered.
-<br>
 
 ### X
-<br>
 - Xeniality is worth less when it must be announced.
 - Xeniality is easier to inherit than to understand.
 - Xeniality teaches a lesson that comfort rarely volunteers.
@@ -1368,7 +1319,111 @@
 - Xylophones leaves footprints even when it claims to stand still.
 - Xylophones can open a door that force would only damage.
 - Xylophones is worth less when it must be announced.
-<br>
+
+### Y
+- Yards may survive the argument but not the evidence.
+- Yards is not improved by making it louder.
+- Yards is easiest to praise when someone else pays its price.
+- Yards may begin as a whisper and end as a rule.
+- Yards cannot repair what pride refuses to name.
+- Yarns is no substitute for knowing when to stop.
+- Yarns turns into a burden when carried only for applause.
+- Yarns is a bridge only if someone crosses it.
+- Yarns can be borrowed, but its consequences cannot.
+- Yarns looks different from the other side of a locked gate.
+- Yawns is seldom noticed until its absence becomes expensive.
+- Yawns grows more convincing when nobody asks for proof.
+- Yawns should be tested before it is trusted.
+- Yawns is most revealing when no reward is offered.
+- Yawns has a habit of returning in a different disguise.
+- Yearning can open a door that force would only damage.
+- Yearning is worth less when it must be announced.
+- Yearning is easier to inherit than to understand.
+- Yearning teaches a lesson that comfort rarely volunteers.
+- Yearning loses its value when measured only in coins.
+- Years is not improved by making it louder.
+- Years is easiest to praise when someone else pays its price.
+- Years may begin as a whisper and end as a rule.
+- Years cannot repair what pride refuses to name.
+- Years makes a poor compass when fear holds the needle.
+- Yesterday turns into a burden when carried only for applause.
+- Yesterday is a bridge only if someone crosses it.
+- Yesterday can be borrowed, but its consequences cannot.
+- Yesterday looks different from the other side of a locked gate.
+- Yesterday finds a shortcut that patience would never take.
+- Yesterdays grows more convincing when nobody asks for proof.
+- Yesterdays should be tested before it is trusted.
+- Yesterdays is most revealing when no reward is offered.
+- Yesterdays has a habit of returning in a different disguise.
+- Yesterdays often arrives after the chance to use it.
+- Yields is worth less when it must be announced.
+- Yields is easier to inherit than to understand.
+- Yields teaches a lesson that comfort rarely volunteers.
+- Yields loses its value when measured only in coins.
+- Yields can conceal a question more important than the answer.
+- Yokes is easiest to praise when someone else pays its price.
+- Yokes may begin as a whisper and end as a rule.
+- Yokes cannot repair what pride refuses to name.
+- Yokes makes a poor compass when fear holds the needle.
+- Yokes leaves footprints even when it claims to stand still.
+- Youth is a bridge only if someone crosses it.
+- Youth can be borrowed, but its consequences cannot.
+- Youth looks different from the other side of a locked gate.
+- Youth finds a shortcut that patience would never take.
+- Youth may survive the argument but not the evidence.
+
+### Z
+- Zeal has a habit of returning in a different disguise.
+- Zeal often arrives after the chance to use it.
+- Zeal is no substitute for knowing when to stop.
+- Zeal turns into a burden when carried only for applause.
+- Zeal is a bridge only if someone crosses it.
+- Zeniths loses its value when measured only in coins.
+- Zeniths can conceal a question more important than the answer.
+- Zeniths is seldom noticed until its absence becomes expensive.
+- Zeniths grows more convincing when nobody asks for proof.
+- Zeniths should be tested before it is trusted.
+- Zephyrs makes a poor compass when fear holds the needle.
+- Zephyrs leaves footprints even when it claims to stand still.
+- Zephyrs can open a door that force would only damage.
+- Zephyrs is worth less when it must be announced.
+- Zephyrs is easier to inherit than to understand.
+- Zeros finds a shortcut that patience would never take.
+- Zeros may survive the argument but not the evidence.
+- Zeros is not improved by making it louder.
+- Zeros is easiest to praise when someone else pays its price.
+- Zeros may begin as a whisper and end as a rule.
+- Zest often arrives after the chance to use it.
+- Zest is no substitute for knowing when to stop.
+- Zest turns into a burden when carried only for applause.
+- Zest is a bridge only if someone crosses it.
+- Zest can be borrowed, but its consequences cannot.
+- Zigzags can conceal a question more important than the answer.
+- Zigzags is seldom noticed until its absence becomes expensive.
+- Zigzags grows more convincing when nobody asks for proof.
+- Zigzags should be tested before it is trusted.
+- Zigzags is most revealing when no reward is offered.
+- Zippers leaves footprints even when it claims to stand still.
+- Zippers can open a door that force would only damage.
+- Zippers is worth less when it must be announced.
+- Zippers is easier to inherit than to understand.
+- Zippers teaches a lesson that comfort rarely volunteers.
+- Zones may survive the argument but not the evidence.
+- Zones is not improved by making it louder.
+- Zones is easiest to praise when someone else pays its price.
+- Zones may begin as a whisper and end as a rule.
+- Zones cannot repair what pride refuses to name.
+- Zoology is no substitute for knowing when to stop.
+- Zoology turns into a burden when carried only for applause.
+- Zoology is a bridge only if someone crosses it.
+- Zoology can be borrowed, but its consequences cannot.
+- Zoology looks different from the other side of a locked gate.
+- Zooming is seldom noticed until its absence becomes expensive.
+- Zooming grows more convincing when nobody asks for proof.
+- Zooming should be tested before it is trusted.
+- Zooming is most revealing when no reward is offered.
+- Zooming has a habit of returning in a different disguise.
+
 
 ### Y
 <br>
