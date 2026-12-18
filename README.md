@@ -1478,6 +1478,12404 @@
 - Zooming has a habit of returning in a different disguise.
 <br>
 
+# Mathorisms: Complete Mathematical Equivalents
+
+## Scope and conventions
+
+- **1370 aphorisms** in the same A–Z order as `Mathorisms_combined.md`.
+- Each entry has regular mathematics, a numerical worked example, a Zero Circle equivalent, and an HSN score.
+- **Models are interpretations, not proven laws.** Some original sayings use a general decision-utility model; repeated sentence patterns share a consistent mathematical interpretation.
+- HSN is a **provisional lexical proxy**, not a verified specification of your custom HSN quantitative engine.
+- H = count of harm-prevention keywords; S = count of support keywords; N = count of necessity keywords, each capped at 9. See the source script for exact dictionaries.
+- Zero Circle uses `ZC(n) = n mod 9`. Fractional model outputs are scaled by the stated integer factor before reduction.
+- HSN combined score is `q = H + 2S + 3N`, reduced modulo 9.
+- Numerical values are illustrative assumptions, not measurements.
+
+## A
+
+### 0001. A barking dog never bites (This does not mean bar fights, just gtfo in that case ie. any port in a storm)
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** general.
+
+### 0002. A bird in the hand is worth two in the bush
+
+- **Regular mathematics:** `Utility_certain=1; Expected_utility_risky=2*p`
+- **Meaning/assumptions:** Compare a certain gain with an uncertain double gain.
+- **Worked example:** `2*0.4 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** specific.
+
+### 0003. A chain is only as strong as its weakest link
+
+- **Regular mathematics:** `Strength=min(link_1,link_2,link_3)`
+- **Meaning/assumptions:** A series chain fails at its weakest component.
+- **Worked example:** `min(8,5,7) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** specific.
+
+### 0004. A fool and his money are soon parted ways
+
+- **Regular mathematics:** `Wealth_after=Wealth_before-avoidable_loss`
+- **Meaning/assumptions:** Avoidable losses reduce available money.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0005. A good beginning makes a good ending
+
+- **Regular mathematics:** `P_success=baseline+start_effect`
+- **Meaning/assumptions:** A good start can raise conditional success probability.
+- **Worked example:** `0.4+0.2 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,2,0); q=0+2(2)+3(0)=4; ZC(q)=4`.
+- **Model type:** specific.
+
+### 0006. A jack of all trades is a master of zen
+
+- **Regular mathematics:** `Average_skill=total_skill/number_of_trades`
+- **Meaning/assumptions:** Breadth distributes finite learning across multiple skills.
+- **Worked example:** `12/3 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0007. A job worth doing, is a job worth doing well
+
+- **Regular mathematics:** `Quality_gap=quality_actual-quality_required`
+- **Meaning/assumptions:** Work meets the standard when the gap is nonnegative.
+- **Worked example:** `9-7 = 2`.
+- **Zero Circle equivalent:** `ZC(2 × 1) = 2 mod 9 = 2`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** specific.
+
+### 0008. A man is known by the company he keeps
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0009. A man with one clock knows time; a man with two clocks is never sure
+
+- **Regular mathematics:** `Clock_disagreement=abs(t_1-t_2)`
+- **Meaning/assumptions:** Disagreeing clocks reveal uncertainty without a reference.
+- **Worked example:** `abs(10-8) = 2`.
+- **Zero Circle equivalent:** `ZC(2 × 1) = 2 mod 9 = 2`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** specific.
+
+### 0010. A nod is as good as a wink to a blind man
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** general.
+
+### 0011. A rising tide lifts all boats
+
+- **Regular mathematics:** `Collective_gain=sum(individual_gains)`
+- **Meaning/assumptions:** Shared improvement can raise aggregate welfare, but distribution matters.
+- **Worked example:** `2+3+4 = 9`.
+- **Zero Circle equivalent:** `ZC(9 × 1) = 9 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0012. A rolling stone gathers no moss
+
+- **Regular mathematics:** `Accumulation=rate*time_stationary`
+- **Meaning/assumptions:** Less stationary time can mean less accumulation.
+- **Worked example:** `2*3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0013. A soft answer turneth away wrath
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** general.
+
+### 0014. A stitch in time saves nine; be prepared.
+
+- **Regular mathematics:** `Savings=late_repair_cost-early_repair_cost`
+- **Meaning/assumptions:** Early intervention avoids later repair costs.
+- **Worked example:** `9-1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** specific.
+
+### 0015. A watched pot never boils (although watch your 3d printer like a hawk)
+
+- **Regular mathematics:** `Boiling_time=energy_needed/heating_power`
+- **Meaning/assumptions:** Watching does not affect heating without physical intervention.
+- **Worked example:** `600/100 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0016. A word, to the wise, is sufficient
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0017. Absence makes the heart grow fonder
+
+- **Regular mathematics:** `Fondness_after=Fondness_initial+growth_rate*time`
+- **Meaning/assumptions:** An assumed positive rate increases fondness during separation.
+- **Worked example:** `5+0.2*10 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0018. Actions speak louder than words
+
+- **Regular mathematics:** `Evidence_gap=action_evidence-word_evidence`
+- **Meaning/assumptions:** Observed actions may be more reliable than claims.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0019. All books become sacred merely when they are destroyed
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0020. All we learn from history is that we learn nothing from history
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** general.
+
+### 0021. An army marches on its stomach
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0022. Any port in a storm
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** general.
+
+### 0023. Anything that can go wrong, will
+
+- **Regular mathematics:** `P_any_failure=1-(1-p)^n`
+- **Meaning/assumptions:** Independent failure opportunities accumulate risk.
+- **Worked example:** `1-(1-0.2)^2 = 0.36`.
+- **Zero Circle equivalent:** `ZC(0.36 × 100) = 36 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** specific.
+
+### 0024. Art is what you can get away with
+
+- **Regular mathematics:** `Reception=novelty*acceptance*(1-resistance)`
+- **Meaning/assumptions:** Creative reception depends on novelty, acceptance and resistance.
+- **Worked example:** `8*0.75*(1-0.2) = 4.8`.
+- **Zero Circle equivalent:** `ZC(4.8 × 10) = 48 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0025. As you sow you will reap
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0026. Ask a silly question, get a silly answer
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0027. Ask and it shall be given
+
+- **Regular mathematics:** `Response_gain=P(response|ask)-P(response|silent)`
+- **Meaning/assumptions:** Asking may improve response probability, not guarantee it.
+- **Worked example:** `0.7-0.2 = 0.5`.
+- **Zero Circle equivalent:** `ZC(0.5 × 10) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0028. Absence can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0029. Absence cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0030. Absence is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0031. Absence is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0032. Absence makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Fondness_after=Fondness_initial+growth_rate*time`
+- **Meaning/assumptions:** An assumed positive rate increases fondness during separation.
+- **Worked example:** `5+0.2*10 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** specific.
+
+### 0033. Advice can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0034. Advice grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0035. Advice leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0036. Advice looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0037. Advice should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0038. Agreement can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0039. Agreement grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0040. Agreement leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0041. Agreement looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0042. Agreement should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0043. Ambition can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0044. Ambition cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0045. Ambition is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0046. Ambition is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0047. Ambition makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0048. Anger can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0049. Anger finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0050. Anger is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0051. Anger is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0052. Anger may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0053. Anxiety can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0054. Anxiety finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0055. Anxiety is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0056. Anxiety is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0057. Anxiety may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0058. Appetite has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0059. Appetite is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0060. Appetite is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0061. Appetite often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0062. Appetite teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0063. Art has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0064. Art is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0065. Art is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0066. Art often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0067. Art teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0068. Attention is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0069. Attention is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0070. Attention loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0071. Attention may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0072. Attention turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0073. Authority is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0074. Authority is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0075. Authority loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0076. Authority may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0077. Authority turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+## B
+
+### 0078. Beggars are choosers (iconoclasted aphorism) hcboinemaxtittyshobrvo
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0079. Being with everything you be with nothing, being with nothing you'll be with everything.
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(2,0,0); q=2+2(0)+3(0)=2; ZC(q)=2`.
+- **Model type:** general.
+
+### 0080. Better late than never; better safe than sorry
+
+- **Regular mathematics:** `Benefit_difference=benefit_late-benefit_never`
+- **Meaning/assumptions:** Delayed useful action may outperform inaction.
+- **Worked example:** `5-0 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,3,0); q=0+2(3)+3(0)=6; ZC(q)=6`.
+- **Model type:** specific.
+
+### 0081. Better to light a candle than curse the darkness
+
+- **Regular mathematics:** `Net_benefit=useful_action-complaint_only`
+- **Meaning/assumptions:** Constructive intervention can improve an outcome.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** specific.
+
+### 0082. Build a better mousetrap and the world will beat a path to your door
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** general.
+
+### 0083. Business happens when they open.
+
+- **Regular mathematics:** `Trading_time=open_hours*activity_rate`
+- **Meaning/assumptions:** Activity depends on operating hours and opportunity.
+- **Worked example:** `8*2 = 16`.
+- **Zero Circle equivalent:** `ZC(16 × 1) = 16 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0084. Balance is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 0085. Balance teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 0086. Balance loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,1); q=0+2(1)+3(1)=5; ZC(q)=5`.
+- **Model type:** pattern.
+
+### 0087. Balance can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 0088. Balance is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 0089. Bargains may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0090. Bargains cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0091. Bargains makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0092. Bargains leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0093. Bargains can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0094. Beauty can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0095. Beauty looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0096. Beauty finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0097. Beauty may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0098. Beauty is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0099. Belief is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0100. Belief has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0101. Belief often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0102. Belief is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0103. Belief turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0104. Betrayal teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0105. Betrayal loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0106. Betrayal can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0107. Betrayal is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0108. Betrayal grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0109. Borders cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0110. Borders makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0111. Borders leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0112. Borders can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0113. Borders is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0114. Bravery looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0115. Bravery finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0116. Bravery may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0117. Bravery is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0118. Bravery is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0119. Bread has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0120. Bread often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0121. Bread is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0122. Bread turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0123. Bread is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0124. Bridges loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0125. Bridges can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0126. Bridges is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0127. Bridges grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0128. Bridges should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0129. Business makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0130. Business leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0131. Business can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0132. Business is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0133. Business is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## C
+
+### 0134. Carpe diem... Sieze the day
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0135. Civilization begins with order, grows with liberty, and dies in chaos.
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0136. Cleanliness is next to godliness
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0137. Cold hands, warm heart.
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0138. Collective conscious can attain singular power
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0139. Common sense is not common
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0140. Crime does not pay
+
+- **Regular mathematics:** `Expected_net=reward-risk_cost-harm_cost`
+- **Meaning/assumptions:** A normative expected-cost model, not a universal empirical law.
+- **Worked example:** `4-3-2 = -1`.
+- **Zero Circle equivalent:** `ZC(-1 × 1) = -1 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** specific.
+
+### 0141. Caution is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0142. Caution is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0143. Caution may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0144. Caution cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0145. Caution makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0146. Certainty turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0147. Certainty is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0148. Certainty can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0149. Certainty looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0150. Certainty finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0151. Change grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0152. Change should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0153. Change is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0154. Change has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0155. Change often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0156. Charity is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0157. Charity is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0158. Charity teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0159. Charity loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0160. Charity can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0161. Choice is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0162. Choice may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0163. Choice cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0164. Choice makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0165. Choice leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0166. Clarity is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0167. Clarity can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0168. Clarity looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0169. Clarity finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0170. Clarity may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0171. Comfort should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0172. Comfort is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0173. Comfort has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0174. Comfort often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0175. Comfort is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0176. Courage is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0177. Courage teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0178. Courage loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0179. Courage can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0180. Courage is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0181. Curiosity may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0182. Curiosity cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0183. Curiosity makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0184. Curiosity leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0185. Curiosity can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0186. Custom can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0187. Custom looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0188. Custom finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0189. Custom may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0190. Custom is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## D
+
+### 0191. Discretion is the better part of valor
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** general.
+
+### 0192. Do unto others as you would want done upon yourself
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0193. Don't bite off more than you can chew; take only what you need.
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** general.
+
+### 0194. Don't burn your bridges unless people are chasing you
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** general.
+
+### 0195. Don't count your chickens before they hatch but understand that's what eggs do
+
+- **Regular mathematics:** `Realized_gain=expected_gain*realization_rate`
+- **Meaning/assumptions:** Expected gains are not yet guaranteed.
+- **Worked example:** `10*0.6 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0196. Don't cry over spilled milk
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0197. Don't drown a man without a raft
+
+- **Regular mathematics:** `Support_margin=available_support-required_support`
+- **Meaning/assumptions:** A safe burden requires adequate support.
+- **Worked example:** `9-6 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(1,1,1); q=1+2(1)+3(1)=6; ZC(q)=6`.
+- **Model type:** specific.
+
+### 0198. Don't fasten your boots in a crosswalk
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0199. Don't give up the ship; Don't sell your house if you only have one
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,1); q=0+2(1)+3(1)=5; ZC(q)=5`.
+- **Model type:** general.
+
+### 0200. Don't hide in the bushels with a lantern or a cell phone
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0201. Don't judge a book by its cover
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0202. Don't kill the goose that lays the golden eggs
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** general.
+
+### 0203. Don't put all your eggs in one basket
+
+- **Regular mathematics:** `Risk_concentration=sum(weight_i^2)`
+- **Meaning/assumptions:** Diversification reduces a simple concentration index.
+- **Worked example:** `0.5^2+0.5^2 = 0.5`.
+- **Zero Circle equivalent:** `ZC(0.5 × 10) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0204. Don't shoot the messenger
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0205. Don't speak ill of the dead
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0206. Don't spit into the wind
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0207. Don't turn the ladder to screw the bulb
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0208. Doubt is the beginning, not the end, of wisdom
+
+- **Regular mathematics:** `Knowledge_gain=questions_tested*information_per_test`
+- **Meaning/assumptions:** Tested questions can increase knowledge.
+- **Worked example:** `3*2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,1,0); q=1+2(1)+3(0)=3; ZC(q)=3`.
+- **Model type:** specific.
+
+### 0209. Danger often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0210. Danger is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0211. Danger turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,1); q=1+2(0)+3(1)=4; ZC(q)=4`.
+- **Model type:** pattern.
+
+### 0212. Danger is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,1); q=1+2(0)+3(1)=4; ZC(q)=4`.
+- **Model type:** pattern.
+
+### 0213. Danger can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0214. Debt can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0215. Debt is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0216. Debt grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0217. Debt should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0218. Debt is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0219. Decency leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0220. Decency can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0221. Decency is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0222. Decency is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0223. Decency teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0224. Delay may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0225. Delay is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0226. Delay is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0227. Delay may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0228. Delay cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0229. Desire is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0230. Desire turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0231. Desire is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0232. Desire can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0233. Desire looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0234. Discipline is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0235. Discipline grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0236. Discipline should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0237. Discipline is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0238. Discipline has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0239. Distance can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0240. Distance is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0241. Distance is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0242. Distance teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0243. Distance loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0244. Doubt is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0245. Doubt is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,1); q=1+2(0)+3(1)=4; ZC(q)=4`.
+- **Model type:** pattern.
+
+### 0246. Doubt may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0247. Doubt cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0248. Doubt makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(2,0,0); q=2+2(0)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 0249. Dreams turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0250. Dreams is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0251. Dreams can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0252. Dreams looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0253. Dreams finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0254. Duty grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0255. Duty should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0256. Duty is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0257. Duty has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0258. Duty often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## E
+
+### 0259. 8 hours of nightly sleep is 8 million in the bank
+
+- **Regular mathematics:** `Sleep_fraction=hours_slept/24`
+- **Meaning/assumptions:** Eight hours is one-third of a 24-hour day; the bank metaphor is not a monetary equality.
+- **Worked example:** `8/24 = 0.333333`.
+- **Zero Circle equivalent:** `ZC(0.333333 × 3) = 1 mod 9 = 1`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0260. Effort teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0261. Effort loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0262. Effort can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0263. Effort is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0264. Effort grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0265. Ego cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0266. Ego makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0267. Ego leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0268. Ego can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0269. Ego is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0270. Empathy looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0271. Empathy finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0272. Empathy may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0273. Empathy is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0274. Empathy is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0275. Endurance has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0276. Endurance often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0277. Endurance is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0278. Endurance turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0279. Endurance is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0280. Envy loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0281. Envy can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0282. Envy is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0283. Envy grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0284. Envy should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0285. Equality makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0286. Equality leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0287. Equality can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0288. Equality is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0289. Equality is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0290. Errors finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0291. Errors may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0292. Errors is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0293. Errors is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0294. Errors may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0295. Excuses often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0296. Excuses is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0297. Excuses turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0298. Excuses is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0299. Excuses can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0300. Expectations can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0301. Expectations is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0302. Expectations grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0303. Expectations should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0304. Expectations is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0305. Experience leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0306. Experience can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0307. Experience is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0308. Experience is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0309. Experience teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## F
+
+### 0310. Free your mind, and the rest will follow.
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0311. Failure is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,1); q=1+2(0)+3(1)=4; ZC(q)=4`.
+- **Model type:** pattern.
+
+### 0312. Failure may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0313. Failure cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0314. Failure makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(2,0,0); q=2+2(0)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 0315. Failure leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0316. Fame is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0317. Fame can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0318. Fame looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0319. Fame finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0320. Fame may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0321. Fear should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0322. Fear is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0323. Fear has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0324. Fear often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0325. Fear is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0326. Fidelity is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0327. Fidelity teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0328. Fidelity loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0329. Fidelity can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0330. Fidelity is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0331. Fire may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0332. Fire cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0333. Fire makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0334. Fire leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0335. Fire can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0336. Flattery can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0337. Flattery looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0338. Flattery finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0339. Flattery may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0340. Flattery is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0341. Fortune is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0342. Fortune has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0343. Fortune often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0344. Fortune is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0345. Fortune turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0346. Freedom teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0347. Freedom loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0348. Freedom can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0349. Freedom is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0350. Freedom grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0351. Friendship cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0352. Friendship makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0353. Friendship leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0354. Friendship can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0355. Friendship is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0356. Futures looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0357. Futures finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0358. Futures may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0359. Futures is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0360. Futures is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+## G
+
+### 0361. God may forgive you, but I won’t. I won’t even try.
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0362. Generosity is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0363. Generosity turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0364. Generosity is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0365. Generosity can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0366. Generosity looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0367. Genius is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0368. Genius grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0369. Genius should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0370. Genius is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0371. Genius has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0372. Gossip can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0373. Gossip is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0374. Gossip is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0375. Gossip teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0376. Gossip loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0377. Grace is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0378. Grace is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0379. Grace may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0380. Grace cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0381. Grace makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0382. Gratitude turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0383. Gratitude is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0384. Gratitude can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0385. Gratitude looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0386. Gratitude finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0387. Greed grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0388. Greed should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0389. Greed is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0390. Greed has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0391. Greed often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0392. Grief is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0393. Grief is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0394. Grief teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0395. Grief loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0396. Grief can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0397. Grit is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0398. Grit may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0399. Grit cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0400. Grit makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0401. Grit leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0402. Growth is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0403. Growth can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0404. Growth looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0405. Growth finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0406. Growth may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0407. Guidance should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0408. Guidance is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0409. Guidance has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0410. Guidance often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0411. Guidance is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## H
+
+### 0412. Human Beings, poem by Satan - They love sports, they hate bad news, they drink beer, and they watch television.
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** general.
+
+### 0413. Habit loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0414. Habit can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0415. Habit is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0416. Habit grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0417. Habit should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0418. Happiness makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0419. Happiness leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0420. Happiness can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0421. Happiness is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0422. Happiness is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0423. Haste finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0424. Haste may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0425. Haste is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0426. Haste is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0427. Haste may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0428. Hatred often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0429. Hatred is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0430. Hatred turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0431. Hatred is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0432. Hatred can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0433. Healing can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0434. Healing is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0435. Healing grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0436. Healing should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0437. Healing is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0438. History leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0439. History can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0440. History is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0441. History is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0442. History teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0443. Honesty may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0444. Honesty is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0445. Honesty is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0446. Honesty may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0447. Honesty cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0448. Honor is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0449. Honor turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0450. Honor is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0451. Honor can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0452. Honor looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0453. Hope is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0454. Hope grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0455. Hope should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0456. Hope is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0457. Hope has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0458. Humility can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0459. Humility is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0460. Humility is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0461. Humility teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0462. Humility loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+## I
+
+### 0463. If you build a better mousetrap the world will clear a path to your door
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** general.
+
+### 0464. If you feed the gulls, they'll pay you in shit
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0465. In order to maintain a convention, you must first break said convention
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** general.
+
+### 0466. Ideas may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0467. Ideas cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0468. Ideas makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0469. Ideas leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0470. Ideas can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0471. Ignorance can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0472. Ignorance looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0473. Ignorance finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0474. Ignorance may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0475. Ignorance is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0476. Illusions is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0477. Illusions has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0478. Illusions often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0479. Illusions is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0480. Illusions turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0481. Imagination teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0482. Imagination loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0483. Imagination can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0484. Imagination is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0485. Imagination grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0486. Impatience cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0487. Impatience makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0488. Impatience leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0489. Impatience can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0490. Impatience is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0491. Independence looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0492. Independence finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0493. Independence may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0494. Independence is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0495. Independence is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0496. Influence has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0497. Influence often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0498. Influence is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0499. Influence turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0500. Influence is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0501. Injustice loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0502. Injustice can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0503. Injustice is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0504. Injustice grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0505. Injustice should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0506. Insight makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0507. Insight leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0508. Insight can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0509. Insight is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0510. Insight is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0511. Integrity finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0512. Integrity may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0513. Integrity is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0514. Integrity is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0515. Integrity may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## J
+
+### 0516. Jargon turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0517. Jargon is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0518. Jargon can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0519. Jargon looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0520. Jargon finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0521. Jealousy grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0522. Jealousy should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0523. Jealousy is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0524. Jealousy has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0525. Jealousy often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0526. Jests is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0527. Jests is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0528. Jests teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0529. Jests loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0530. Jests can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0531. Jobs is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0532. Jobs may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0533. Jobs cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0534. Jobs makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0535. Jobs leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0536. Journalism is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0537. Journalism can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0538. Journalism looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0539. Journalism finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0540. Journalism may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0541. Journey should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0542. Journey is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0543. Journey has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0544. Journey often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0545. Journey is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0546. Joy is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0547. Joy teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0548. Joy loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0549. Joy can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0550. Joy is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0551. Judges may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0552. Judges cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0553. Judges makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0554. Judges leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0555. Judges can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0556. Judgment can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0557. Judgment looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0558. Judgment finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0559. Judgment may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0560. Judgment is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0561. Justice is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0562. Justice has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0563. Justice often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0564. Justice is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0565. Justice turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+## K
+
+### 0566. Keep your friends close, and your enemies closer
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** general.
+
+### 0567. Keepsakes can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0568. Keepsakes is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0569. Keepsakes grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0570. Keepsakes should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0571. Keepsakes is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0572. Keys leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0573. Keys can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0574. Keys is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0575. Keys is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0576. Keys teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0577. Kindness may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0578. Kindness is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0579. Kindness is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0580. Kindness may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0581. Kindness cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0582. Kings is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0583. Kings turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0584. Kings is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0585. Kings can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0586. Kings looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0587. Kinship is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0588. Kinship grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0589. Kinship should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0590. Kinship is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0591. Kinship has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0592. Kitchens can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0593. Kitchens is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0594. Kitchens is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0595. Kitchens teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0596. Kitchens loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0597. Kites is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0598. Kites is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0599. Kites may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0600. Kites cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0601. Kites makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0602. Knocks turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0603. Knocks is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0604. Knocks can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0605. Knocks looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0606. Knocks finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0607. Knots grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0608. Knots should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0609. Knots is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0610. Knots has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0611. Knots often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0612. Knowledge is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0613. Knowledge is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0614. Knowledge teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0615. Knowledge loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0616. Knowledge can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## L
+
+### 0617. Life is dependent on humility
+
+- **Regular mathematics:** `Learning=openness*feedback`
+- **Meaning/assumptions:** Humility can support learning from feedback.
+- **Worked example:** `0.8*10 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0618. Labor cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0619. Labor makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0620. Labor leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0621. Labor can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0622. Labor is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0623. Language looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0624. Language finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0625. Language may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0626. Language is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0627. Language is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0628. Laughter has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0629. Laughter often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0630. Laughter is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0631. Laughter turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0632. Laughter is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0633. Law loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0634. Law can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0635. Law is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0636. Law grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0637. Law should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0638. Leadership makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0639. Leadership leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0640. Leadership can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0641. Leadership is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0642. Leadership is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0643. Learning finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0644. Learning may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0645. Learning is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0646. Learning is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0647. Learning may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0648. Liberty often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0649. Liberty is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0650. Liberty turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0651. Liberty is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0652. Liberty can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0653. Limits can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0654. Limits is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0655. Limits grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0656. Limits should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0657. Limits is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0658. Logic leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0659. Logic can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0660. Logic is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0661. Logic is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0662. Logic teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0663. Loyalty may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0664. Loyalty is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0665. Loyalty is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0666. Loyalty may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0667. Loyalty cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## M
+
+### 0668. Most problems are solved on the world's stage
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0669. Machines is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0670. Machines can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0671. Machines looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0672. Machines finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0673. Machines may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0674. Manners should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0675. Manners is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0676. Manners has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0677. Manners often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0678. Manners is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0679. Memory is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0680. Memory teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0681. Memory loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0682. Memory can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0683. Memory is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0684. Mercy may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0685. Mercy cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0686. Mercy makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0687. Mercy leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0688. Mercy can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0689. Methods can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0690. Methods looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0691. Methods finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0692. Methods may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0693. Methods is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0694. Mistakes is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0695. Mistakes has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0696. Mistakes often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0697. Mistakes is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0698. Mistakes turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0699. Money teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0700. Money loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0701. Money can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0702. Money is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0703. Money grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0704. Morals cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0705. Morals makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0706. Morals leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0707. Morals can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0708. Morals is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0709. Motion looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0710. Motion finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0711. Motion may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0712. Motion is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0713. Motion is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0714. Music has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0715. Music often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0716. Music is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0717. Music turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0718. Music is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+## N
+
+### 0719. No one is innocent
+
+- **Regular mathematics:** `Net_utility=expected_benefit-expected_cost`
+- **Meaning/assumptions:** General conditional utility model; the aphorism does not determine a unique quantitative law.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** general.
+
+### 0720. No publicity
+
+- **Regular mathematics:** `Net_publicity=exposure_benefit-reputation_harm`
+- **Meaning/assumptions:** Publicity can have both benefits and harms.
+- **Worked example:** `7-5 = 2`.
+- **Zero Circle equivalent:** `ZC(2 × 1) = 2 mod 9 = 2`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** specific.
+
+### 0721. Names is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0722. Names grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0723. Names should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0724. Names is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0725. Names has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0726. Nature can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0727. Nature is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0728. Nature is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0729. Nature teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0730. Nature loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0731. Necessity is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0732. Necessity is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0733. Necessity may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0734. Necessity cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0735. Necessity makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,1); q=1+2(0)+3(1)=4; ZC(q)=4`.
+- **Model type:** pattern.
+
+### 0736. Neglect turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0737. Neglect is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0738. Neglect can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0739. Neglect looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0740. Neglect finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0741. Nerves grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0742. Nerves should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0743. Nerves is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0744. Nerves has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0745. Nerves often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0746. News is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0747. News is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0748. News teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0749. News loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0750. News can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0751. Nobility is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0752. Nobility may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0753. Nobility cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0754. Nobility makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0755. Nobility leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0756. Noise is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0757. Noise can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0758. Noise looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0759. Noise finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0760. Noise may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0761. Novelty should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0762. Novelty is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0763. Novelty has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0764. Novelty often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0765. Novelty is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0766. Numbers is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0767. Numbers teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0768. Numbers loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0769. Numbers can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0770. Numbers is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## O
+
+### 0771. Obedience makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0772. Obedience leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0773. Obedience can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0774. Obedience is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0775. Obedience is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0776. Observation finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0777. Observation may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0778. Observation is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0779. Observation is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0780. Observation may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0781. Obstacles often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0782. Obstacles is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0783. Obstacles turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0784. Obstacles is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0785. Obstacles can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0786. Odds can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0787. Odds is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0788. Odds grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0789. Odds should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0790. Odds is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0791. Offers leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0792. Offers can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0793. Offers is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0794. Offers is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0795. Offers teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0796. Opinions may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0797. Opinions is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0798. Opinions is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0799. Opinions may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0800. Opinions cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0801. Opportunity is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0802. Opportunity turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0803. Opportunity is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0804. Opportunity can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0805. Opportunity looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0806. Order is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0807. Order grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0808. Order should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0809. Order is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0810. Order has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0811. Origins can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0812. Origins is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0813. Origins is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0814. Origins teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0815. Origins loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0816. Ownership is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0817. Ownership is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0818. Ownership may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0819. Ownership cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0820. Ownership makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+## P
+
+### 0821. Patience can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0822. Patience looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0823. Patience finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0824. Patience may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0825. Patience is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0826. Peace is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0827. Peace has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0828. Peace often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0829. Peace is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0830. Peace turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0831. Perception teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0832. Perception loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0833. Perception can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0834. Perception is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0835. Perception grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0836. Persistence cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0837. Persistence makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0838. Persistence leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0839. Persistence can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0840. Persistence is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0841. Plans looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0842. Plans finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0843. Plans may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0844. Plans is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0845. Plans is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0846. Pleasure has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0847. Pleasure often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0848. Pleasure is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0849. Pleasure turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0850. Pleasure is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0851. Poverty loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0852. Poverty can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0853. Poverty is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0854. Poverty grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0855. Poverty should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0856. Power makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0857. Power leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0858. Power can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0859. Power is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0860. Power is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0861. Pride finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0862. Pride may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0863. Pride is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0864. Pride is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0865. Pride may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0866. Promises often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0867. Promises is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0868. Promises turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0869. Promises is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0870. Promises can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## Q
+
+### 0871. Quality grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0872. Quality should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0873. Quality is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0874. Quality has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0875. Quality often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0876. Quarrels is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0877. Quarrels is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0878. Quarrels teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0879. Quarrels loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0880. Quarrels can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0881. Questions is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0882. Questions may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0883. Questions cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0884. Questions makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0885. Questions leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0886. Quests is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0887. Quests can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0888. Quests looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0889. Quests finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0890. Quests may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0891. Queues should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0892. Queues is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0893. Queues has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0894. Queues often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0895. Queues is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0896. Quicksand is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0897. Quicksand teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0898. Quicksand loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0899. Quicksand can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0900. Quicksand is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0901. Quiet may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0902. Quiet cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0903. Quiet makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0904. Quiet leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0905. Quiet can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0906. Quirks can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0907. Quirks looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0908. Quirks finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0909. Quirks may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0910. Quirks is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0911. Quotas is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0912. Quotas has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0913. Quotas often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0914. Quotas is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0915. Quotas turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0916. Quotes teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0917. Quotes loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0918. Quotes can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0919. Quotes is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0920. Quotes grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## R
+
+### 0921. Reason leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0922. Reason can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0923. Reason is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0924. Reason is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0925. Reason teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0926. Rebellion may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0927. Rebellion is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0928. Rebellion is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0929. Rebellion may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0930. Rebellion cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0931. Regret is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0932. Regret turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0933. Regret is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0934. Regret can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0935. Regret looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0936. Reputation is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0937. Reputation grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0938. Reputation should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0939. Reputation is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0940. Reputation has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0941. Resentment can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0942. Resentment is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0943. Resentment is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0944. Resentment teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0945. Resentment loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0946. Resilience is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0947. Resilience is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0948. Resilience may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0949. Resilience cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0950. Resilience makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0951. Respect turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0952. Respect is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0953. Respect can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0954. Respect looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0955. Respect finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0956. Rest grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0957. Rest should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0958. Rest is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0959. Rest has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0960. Rest often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0961. Revenge is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0962. Revenge is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0963. Revenge teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0964. Revenge loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0965. Revenge can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0966. Risk is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,1); q=1+2(0)+3(1)=4; ZC(q)=4`.
+- **Model type:** pattern.
+
+### 0967. Risk may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0968. Risk cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0969. Risk makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(2,0,0); q=2+2(0)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 0970. Risk leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+## S
+
+### 0971. Safety looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0972. Safety finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0973. Safety may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0974. Safety is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0975. Safety is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0976. Secrets has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0977. Secrets often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0978. Secrets is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0979. Secrets turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0980. Secrets is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0981. Selfishness loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0982. Selfishness can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0983. Selfishness is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0984. Selfishness grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0985. Selfishness should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0986. Silence makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 0987. Silence leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0988. Silence can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0989. Silence is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 0990. Silence is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0991. Skill finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0992. Skill may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0993. Skill is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0994. Skill is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0995. Skill may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0996. Solitude often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0997. Solitude is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 0998. Solitude turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 0999. Solitude is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1000. Solitude can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1001. Speed can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1002. Speed is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1003. Speed grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1004. Speed should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1005. Speed is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1006. Stories leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1007. Stories can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1008. Stories is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1009. Stories is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1010. Stories teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1011. Strength may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1012. Strength is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1013. Strength is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1014. Strength may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1015. Strength cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1016. Success is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1017. Success turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1018. Success is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1019. Success can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1020. Success looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## T
+
+### 1021. Talent should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1022. Talent is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1023. Talent has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1024. Talent often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1025. Talent is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1026. Temper is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1027. Temper teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1028. Temper loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1029. Temper can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1030. Temper is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1031. Time may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1032. Time cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1033. Time makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,1); q=1+2(0)+3(1)=4; ZC(q)=4`.
+- **Model type:** pattern.
+
+### 1034. Time leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1035. Time can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1036. Timing can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1037. Timing looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1038. Timing finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1039. Timing may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1040. Timing is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1041. Tolerance is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1042. Tolerance has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1043. Tolerance often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1044. Tolerance is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1045. Tolerance turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1046. Trade teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1047. Trade loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1048. Trade can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1049. Trade is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1050. Trade grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1051. Tradition cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1052. Tradition makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1053. Tradition leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1054. Tradition can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1055. Tradition is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1056. Trials looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1057. Trials finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1058. Trials may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1059. Trials is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1060. Trials is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1061. Trust has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 1062. Trust often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 1063. Trust is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 1064. Trust turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,1); q=0+2(1)+3(1)=5; ZC(q)=5`.
+- **Model type:** pattern.
+
+### 1065. Trust is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,1); q=0+2(1)+3(1)=5; ZC(q)=5`.
+- **Model type:** pattern.
+
+### 1066. Truth loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1067. Truth can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1068. Truth is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1069. Truth grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1070. Truth should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## U
+
+### 1071. Uncertainty can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1072. Uncertainty is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1073. Uncertainty is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1074. Uncertainty teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1075. Uncertainty loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1076. Underdogs is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1077. Underdogs is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1078. Underdogs may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1079. Underdogs cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1080. Underdogs makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1081. Understanding turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1082. Understanding is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1083. Understanding can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1084. Understanding looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1085. Understanding finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1086. Unity grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1087. Unity should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1088. Unity is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1089. Unity has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1090. Unity often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1091. Unrest is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1092. Unrest is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1093. Unrest teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1094. Unrest loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1095. Unrest can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1096. Upheaval is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1097. Upheaval may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1098. Upheaval cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1099. Upheaval makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1100. Upheaval leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1101. Urgency is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1102. Urgency can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1103. Urgency looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1104. Urgency finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1105. Urgency may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1106. Usefulness should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1107. Usefulness is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1108. Usefulness has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1109. Usefulness often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1110. Usefulness is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1111. Utility is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1112. Utility teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1113. Utility loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1114. Utility can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1115. Utility is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1116. Utopia may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1117. Utopia cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1118. Utopia makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1119. Utopia leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1120. Utopia can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+## V
+
+### 1121. Valor finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1122. Valor may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1123. Valor is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1124. Valor is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1125. Valor may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1126. Vanity often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1127. Vanity is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1128. Vanity turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1129. Vanity is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1130. Vanity can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1131. Variety can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1132. Variety is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1133. Variety grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1134. Variety should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1135. Variety is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1136. Velocity leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1137. Velocity can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1138. Velocity is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1139. Velocity is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1140. Velocity teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1141. Vengeance may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1142. Vengeance is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1143. Vengeance is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1144. Vengeance may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1145. Vengeance cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1146. Victory is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1147. Victory turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1148. Victory is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1149. Victory can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1150. Victory looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1151. Vigilance is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1152. Vigilance grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1153. Vigilance should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1154. Vigilance is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1155. Vigilance has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1156. Virtue can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1157. Virtue is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1158. Virtue is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1159. Virtue teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1160. Virtue loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1161. Vision is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1162. Vision is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1163. Vision may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1164. Vision cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1165. Vision makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1166. Voices turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1167. Voices is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1168. Voices can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1169. Voices looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1170. Voices finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## W
+
+### 1171. Wages is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1172. Wages has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1173. Wages often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1174. Wages is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1175. Wages turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1176. War teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1177. War loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1178. War can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1179. War is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1180. War grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1181. Waste cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1182. Waste makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1183. Waste leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1184. Waste can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1185. Waste is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1186. Wealth looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1187. Wealth finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1188. Wealth may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1189. Wealth is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1190. Wealth is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1191. Weather has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1192. Weather often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1193. Weather is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1194. Weather turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1195. Weather is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1196. Wisdom loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,1); q=0+2(1)+3(1)=5; ZC(q)=5`.
+- **Model type:** pattern.
+
+### 1197. Wisdom can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 1198. Wisdom is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 1199. Wisdom grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 1200. Wisdom should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,1,0); q=0+2(1)+3(0)=2; ZC(q)=2`.
+- **Model type:** pattern.
+
+### 1201. Wishes makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1202. Wishes leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1203. Wishes can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1204. Wishes is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1205. Wishes is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1206. Words finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1207. Words may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1208. Words is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1209. Words is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1210. Words may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1211. Work often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1212. Work is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1213. Work turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1214. Work is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1215. Work can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1216. Worry can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1217. Worry is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1218. Worry grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1219. Worry should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1220. Worry is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## X
+
+### 1221. Xeniality is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1222. Xeniality is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1223. Xeniality teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1224. Xeniality loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1225. Xeniality can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1226. Xenocracy is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1227. Xenocracy may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1228. Xenocracy cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1229. Xenocracy makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1230. Xenocracy leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1231. Xenodochy is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1232. Xenodochy can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1233. Xenodochy looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1234. Xenodochy finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1235. Xenodochy may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1236. Xenogenesis should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1237. Xenogenesis is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1238. Xenogenesis has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1239. Xenogenesis often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1240. Xenogenesis is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1241. Xenografts is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1242. Xenografts teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1243. Xenografts loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1244. Xenografts can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1245. Xenografts is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1246. Xenoliths may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1247. Xenoliths cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1248. Xenoliths makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1249. Xenoliths leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1250. Xenoliths can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1251. Xenophobia can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1252. Xenophobia looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1253. Xenophobia finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1254. Xenophobia may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1255. Xenophobia is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1256. Xerography is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1257. Xerography has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1258. Xerography often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1259. Xerography is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1260. Xerography turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1261. Xylem teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1262. Xylem loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1263. Xylem can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1264. Xylem is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1265. Xylem grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1266. Xylophones cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1267. Xylophones makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1268. Xylophones leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1269. Xylophones can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1270. Xylophones is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+## Y
+
+### 1271. Yards may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1272. Yards is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1273. Yards is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1274. Yards may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1275. Yards cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1276. Yarns is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1277. Yarns turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1278. Yarns is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1279. Yarns can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1280. Yarns looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1281. Yawns is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1282. Yawns grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1283. Yawns should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1284. Yawns is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1285. Yawns has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1286. Yearning can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1287. Yearning is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1288. Yearning is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1289. Yearning teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1290. Yearning loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1291. Years is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1292. Years is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1293. Years may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1294. Years cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1295. Years makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1296. Yesterday turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1297. Yesterday is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1298. Yesterday can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1299. Yesterday looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1300. Yesterday finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1301. Yesterdays grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1302. Yesterdays should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1303. Yesterdays is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1304. Yesterdays has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1305. Yesterdays often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1306. Yields is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1307. Yields is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1308. Yields teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1309. Yields loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1310. Yields can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1311. Yokes is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1312. Yokes may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1313. Yokes cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1314. Yokes makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1315. Yokes leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1316. Youth is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1317. Youth can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1318. Youth looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1319. Youth finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1320. Youth may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+## Z
+
+### 1321. Zeal has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1322. Zeal often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1323. Zeal is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1324. Zeal turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1325. Zeal is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1326. Zeniths loses its value when measured only in coins.
+
+- **Regular mathematics:** `Total_value=monetary+nonmonetary`
+- **Meaning/assumptions:** Market price omits nonmonetary value.
+- **Worked example:** `3+5 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1327. Zeniths can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1328. Zeniths is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1329. Zeniths grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1330. Zeniths should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1331. Zephyrs makes a poor compass when fear holds the needle.
+
+- **Regular mathematics:** `Direction_quality=signal/(signal+fear)`
+- **Meaning/assumptions:** Fear competes with useful decision information.
+- **Worked example:** `6/(6+4) = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(1,0,0); q=1+2(0)+3(0)=1; ZC(q)=1`.
+- **Model type:** pattern.
+
+### 1332. Zephyrs leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1333. Zephyrs can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1334. Zephyrs is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1335. Zephyrs is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1336. Zeros finds a shortcut that patience would never take.
+
+- **Regular mathematics:** `Time_saved=standard_time-shortcut_time`
+- **Meaning/assumptions:** A shortcut reduces elapsed time, though it may add risks.
+- **Worked example:** `10-6 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1337. Zeros may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1338. Zeros is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1339. Zeros is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1340. Zeros may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1341. Zest often arrives after the chance to use it.
+
+- **Regular mathematics:** `Missed_value=value*late_indicator`
+- **Meaning/assumptions:** Late arrival can lose an opportunity.
+- **Worked example:** `8*1 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1342. Zest is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1343. Zest turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1344. Zest is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1345. Zest can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1346. Zigzags can conceal a question more important than the answer.
+
+- **Regular mathematics:** `I_visible=I_total-I_hidden`
+- **Meaning/assumptions:** I is relevant information; hidden questions reduce visible information.
+- **Worked example:** `10-3 = 7`.
+- **Zero Circle equivalent:** `ZC(7 × 1) = 7 mod 9 = 7`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1347. Zigzags is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1348. Zigzags grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1349. Zigzags should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1350. Zigzags is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1351. Zippers leaves footprints even when it claims to stand still.
+
+- **Regular mathematics:** `Trace=actions*trace_rate`
+- **Meaning/assumptions:** Actions leave observable consequences.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1352. Zippers can open a door that force would only damage.
+
+- **Regular mathematics:** `Net_access=cooperation_gain-force_damage`
+- **Meaning/assumptions:** Cooperation may outperform coercion.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1353. Zippers is worth less when it must be announced.
+
+- **Regular mathematics:** `Credibility=merit-promotion_cost`
+- **Meaning/assumptions:** Self-promotion can reduce perceived credibility.
+- **Worked example:** `8-2 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,2); q=0+2(0)+3(2)=6; ZC(q)=6`.
+- **Model type:** pattern.
+
+### 1354. Zippers is easier to inherit than to understand.
+
+- **Regular mathematics:** `Understanding_gap=transmitted-verified`
+- **Meaning/assumptions:** Transmission need not imply comprehension.
+- **Worked example:** `9-4 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1355. Zippers teaches a lesson that comfort rarely volunteers.
+
+- **Regular mathematics:** `Learning_gain=challenge*reflection`
+- **Meaning/assumptions:** Difficulty plus reflection can produce learning.
+- **Worked example:** `4*2 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1356. Zones may survive the argument but not the evidence.
+
+- **Regular mathematics:** `Belief_after=prior_belief*evidence_fit`
+- **Meaning/assumptions:** Evidence can reduce confidence in a claim.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1357. Zones is not improved by making it louder.
+
+- **Regular mathematics:** `Quality_gain_from_volume=0`
+- **Meaning/assumptions:** In this model, increased volume alone does not improve quality.
+- **Worked example:** `0 = 0`.
+- **Zero Circle equivalent:** `ZC(0 × 1) = 0 mod 9 = 0`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1358. Zones is easiest to praise when someone else pays its price.
+
+- **Regular mathematics:** `Private_benefit=total_benefit-externalized_cost`
+- **Meaning/assumptions:** Praise is easier when costs are borne by others.
+- **Worked example:** `9-3 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1359. Zones may begin as a whisper and end as a rule.
+
+- **Regular mathematics:** `Influence_final=influence_initial*amplification`
+- **Meaning/assumptions:** Repeated adoption can amplify an idea into a norm.
+- **Worked example:** `2*4 = 8`.
+- **Zero Circle equivalent:** `ZC(8 × 1) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1360. Zones cannot repair what pride refuses to name.
+
+- **Regular mathematics:** `Repair=min(effort,acknowledgment)`
+- **Meaning/assumptions:** Repair requires both effort and acknowledgement.
+- **Worked example:** `min(8,3) = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1361. Zoology is no substitute for knowing when to stop.
+
+- **Regular mathematics:** `Net_gain=benefit-cost_of_excess`
+- **Meaning/assumptions:** Knowing when to stop can prevent diminishing returns.
+- **Worked example:** `8-5 = 3`.
+- **Zero Circle equivalent:** `ZC(3 × 1) = 3 mod 9 = 3`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1362. Zoology turns into a burden when carried only for applause.
+
+- **Regular mathematics:** `Net_value=intrinsic_value-performance_cost`
+- **Meaning/assumptions:** Seeking applause can impose costs on the activity.
+- **Worked example:** `8-3 = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1363. Zoology is a bridge only if someone crosses it.
+
+- **Regular mathematics:** `Connection=bridge_capacity*use_rate`
+- **Meaning/assumptions:** An available connection is effective only when used.
+- **Worked example:** `8*0.5 = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,1); q=0+2(0)+3(1)=3; ZC(q)=3`.
+- **Model type:** pattern.
+
+### 1364. Zoology can be borrowed, but its consequences cannot.
+
+- **Regular mathematics:** `Liability=impact*responsibility_share`
+- **Meaning/assumptions:** Consequences remain with whoever bears the impact.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1365. Zoology looks different from the other side of a locked gate.
+
+- **Regular mathematics:** `Perspective_gap=abs(view_A-view_B)`
+- **Meaning/assumptions:** Perceptions differ across vantage points.
+- **Worked example:** `abs(8-3) = 5`.
+- **Zero Circle equivalent:** `ZC(5 × 1) = 5 mod 9 = 5`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1366. Zooming is seldom noticed until its absence becomes expensive.
+
+- **Regular mathematics:** `Salience=loss_cost*absence_indicator`
+- **Meaning/assumptions:** The impact becomes noticeable when a loss occurs.
+- **Worked example:** `6*1 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1367. Zooming grows more convincing when nobody asks for proof.
+
+- **Regular mathematics:** `Apparent_certainty=claims/(1+challenges)`
+- **Meaning/assumptions:** Unchallenged claims can appear more persuasive without becoming truer.
+- **Worked example:** `8/(1+1) = 4`.
+- **Zero Circle equivalent:** `ZC(4 × 1) = 4 mod 9 = 4`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1368. Zooming should be tested before it is trusted.
+
+- **Regular mathematics:** `Reliability=successful_tests/total_tests`
+- **Meaning/assumptions:** Trust should reflect observed test outcomes.
+- **Worked example:** `8/10 = 0.8`.
+- **Zero Circle equivalent:** `ZC(0.8 × 10) = 8 mod 9 = 8`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1369. Zooming is most revealing when no reward is offered.
+
+- **Regular mathematics:** `Intrinsic_signal=action_without_reward/total_actions`
+- **Meaning/assumptions:** Unrewarded behavior may reveal intrinsic motivation.
+- **Worked example:** `6/10 = 0.6`.
+- **Zero Circle equivalent:** `ZC(0.6 × 10) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+### 1370. Zooming has a habit of returning in a different disguise.
+
+- **Regular mathematics:** `Recurrence=base_rate*retention`
+- **Meaning/assumptions:** Persisting tendencies can reappear in new forms.
+- **Worked example:** `8*0.75 = 6`.
+- **Zero Circle equivalent:** `ZC(6 × 1) = 6 mod 9 = 6`.
+- **HSN quantitative score:** `(H,S,N)=(0,0,0); q=0+2(0)+3(0)=0; ZC(q)=0`.
+- **Model type:** pattern.
+
+--------------------------------------------------------------------------
+OLD
+--------------------------------------------------------------------------
 MATH UPDATE:
 # Absence Makes the Heart Grow Fonder
 
