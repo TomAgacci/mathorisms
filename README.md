@@ -7,6 +7,7 @@
 - Absence is a bridge only if someone crosses it.
 - Absence is seldom noticed until its absence becomes expensive.
 - Absence makes a poor compass when fear holds the needle.
+- Absence makes the heart grow fonder.
 - Advice can be borrowed, but its consequences cannot.
 - Advice grows more convincing when nobody asks for proof.
 - Advice leaves footprints even when it claims to stand still.
