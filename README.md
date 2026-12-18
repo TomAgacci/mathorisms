@@ -3,7 +3,7 @@
 
 
 ### A
-- A barking dog never bites (This does not mean bar fights, just gtfo in that case ie. any port in a storm)
+- A barking dog never bites (This does not mean bar fights, just get out in that case ie. any port in a storm)
 - A bird in the hand is worth two in the bush
 - A chain is only as strong as its weakest link
 - A fool and his money are soon parted ways
