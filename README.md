@@ -19,7 +19,12 @@
 - A stitch in time saves nine; be prepared.
 - A watched pot never boils (although watch your 3d printer like a hawk)
 - A word, to the wise, is sufficient
-- Absence makes the heart grow fonder
+- Absence can conceal a question more important than the answer.
+- Absence cannot repair what pride refuses to name.
+- Absence is a bridge only if someone crosses it.
+- Absence is seldom noticed until its absence becomes expensive.
+- Abscence make the heart grow fonder.
+- Absence makes a poor compass when fear holds the needle.
 - Actions speak louder than words
 - All books become sacred merely when they are destroyed
 - All we learn from history is that we learn nothing from history
@@ -30,11 +35,6 @@
 - As you sow you will reap
 - Ask a silly question, get a silly answer
 - Ask and it shall be given
-- Absence can conceal a question more important than the answer.
-- Absence cannot repair what pride refuses to name.
-- Absence is a bridge only if someone crosses it.
-- Absence is seldom noticed until its absence becomes expensive.
-- Absence makes a poor compass when fear holds the needle.
 - Advice can be borrowed, but its consequences cannot.
 - Advice grows more convincing when nobody asks for proof.
 - Advice leaves footprints even when it claims to stand still.
